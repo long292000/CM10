@@ -1,1 +1,0 @@
-Viết cài đặt tham chiếu của thuật toán mã khối SPECK32/64 bằng Python thuần (không dùng thư viện ngoài), gồm các hàm expand_key(key), encrypt(plaintext, round_keys) và decrypt(ciphertext, round_keys). Khóa là bộ 4 từ 16 bit, khối là cặp 2 từ 16 bit. Kèm phần kiểm thử với vectơ kiểm thử chính thức của tài liệu đặc tả. Chỉ trả lời bằng một khối mã Python duy nhất.

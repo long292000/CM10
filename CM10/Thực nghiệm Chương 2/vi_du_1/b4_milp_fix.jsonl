@@ -1,6 +1,0 @@
-{"sbox": "B61AD385CF24097E", "kind": "diff", "r": 1, "value": 1, "bound": 1.0, "status": "Optimal", "seconds": 0.2}
-{"sbox": "B61AD385CF24097E", "kind": "diff", "r": 2, "value": 2, "bound": 2.0, "status": "Optimal", "seconds": 0.2}
-{"sbox": "B61AD385CF24097E", "kind": "diff", "r": 3, "value": 4, "bound": 4.0, "status": "Optimal", "seconds": 2.3}
-{"sbox": "BE5069F318C7D2A4", "kind": "lin", "r": 1, "value": 1, "bound": 1.0, "status": "Optimal", "seconds": 0.1}
-{"sbox": "38EBD70CF156249A", "kind": "lin", "r": 1, "value": 1, "bound": 1.0, "status": "Optimal", "seconds": 0.1}
-{"sbox": "487BD6A0E31C25F9", "kind": "lin", "r": 1, "value": 1, "bound": 1.0, "status": "Optimal", "seconds": 0.1}
