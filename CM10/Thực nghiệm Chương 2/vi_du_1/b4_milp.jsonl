@@ -1,0 +1,35 @@
+{"sbox": "B61AD385CF24097E", "kind": "diff", "r": 1, "value": 1, "bound": 1.0, "status": "Optimal", "seconds": 0.1}{{"sbox": "C56B90AD3EF84712", "kind": "diff", "r": 2, "value": 2, "bound": 2.0, "status": "Optimal", "seconds": 0.2}{"{"sbox": "C56B90AD3EF84712", "kind": "diff", "r": 3, "value": 4, "bound": 4.0, "status": "Optimal", "seconds": 1.3}
+{"sbox": "B61AD385CF24097E", "kind": "diff", "r": 4, "value": 6, "bound": 6.0, "status": "Optimal", "seconds": 2.7}
+{"sbox": "B61AD385CF24097E", "kind": "diff", "r": 5, "value": 10, "bound": 10.0, "status": "Optimal", "seconds": 222.7}
+"B61AD385CF24097E", "kind": "lin", "r": 1, "value": 1, "bound": 1.0, "status": "Optimal", "seconds": 0.1}
+{"sbox": "B61AD385CF24097E", "kind": "lin", "r": 2, "value": 2, "bound": 2.0, "status": "Optimal", "seconds": 0.1}
+{"sbox": "B61AD385CF24097E", "kind": "lin", "r": 3, "value": 3, "bound": 3.0, "status": "Optimal", "seconds": 0.2}
+{"sbox": "B61AD385CF24097E", "kind": "lin", "r": 4, "value": 4, "bound": 4.0, "status": "Optimal", "seconds": 0.3}
+{"sbox": "B61AD385CF24097E", "kind": "lin", "r": 5, "value": 5, "bound": 5.0, "status": "Optimal", "seconds": 0.4}
+{"sbox": "BE5069F318C7D2A4", "kind": "diff", "r": 1, "value": 1, "bound": 1.0, "status": "Optimal", "seconds": 0.1}
+{"sbox": "BE5069F318C7D2A4", "kind": "diff", "r": 2, "value": 2, "bound": 2.0, "status": "Optimal", "seconds": 0.2}
+{"sbox": "BE5069F318C7D2A4", "kind": "diff", "r": 3, "value": 4, "bound": 4.0, "status": "Optimal", "seconds": 1.3}
+{"sbox": "BE5069F318C7D2A4", "kind": "diff", "r": 4, "value": 6, "bound": 6.0, "status": "Optimal", "seconds": 6.4}
+{"sbox": "BE5069F318C7D2A4", "kind": "diff", "r": 5, "value": 10, "bound": 10.0, "status": "Optimal", "seconds": 167.6}
+x": "BE5069F318C7D2A4", "kind": "lin", "r": 2, "value": 2, "bound": 2.0, "status": "Optimal", "seconds": 0.2}
+{"sbox": "BE5069F318C7D2A4", "kind": "lin", "r": 3, "value": 3, "bound": 3.0, "status": "Optimal", "seconds": 0.3}
+{"sbox": "BE5069F318C7D2A4", "kind": "lin", "r": 4, "value": 4, "bound": 4.0, "status": "Optimal", "seconds": 0.4}
+{"sbox": "BE5069F318C7D2A4", "kind": "lin", "r": 5, "value": 5, "bound": 5.0, "status": "Optimal", "seconds": 0.5}
+{"sbox": "38EBD70CF156249A", "kind": "diff", "r": 1, "value": 1, "bound": 1.0, "status": "Optimal", "seconds": 0.2}
+{"sbox": "38EBD70CF156249A", "kind": "diff", "r": 2, "value": 2, "bound": 2.0, "status": "Optimal", "seconds": 0.2}
+{"sbox": "38EBD70CF156249A", "kind": "diff", "r": 3, "value": 4, "bound": 4.0, "status": "Optimal", "seconds": 2.7}
+{"sbox": "38EBD70CF156249A", "kind": "diff", "r": 4, "value": 6, "bound": 6.0, "status": "Optimal", "seconds": 11.7}
+{"sbox": "38EBD70CF156249A", "kind": "diff", "r": 5, "value": 10, "bound": 10.0, "status": "Optimal", "seconds": 179.5}
+x": "38EBD70CF156249A", "kind": "lin", "r": 2, "value": 2, "bound": 2.0, "status": "Optimal", "seconds": 0.2}
+{"sbox": "38EBD70CF156249A", "kind": "lin", "r": 3, "value": 3, "bound": 3.0, "status": "Optimal", "seconds": 0.3}
+{"sbox": "38EBD70CF156249A", "kind": "lin", "r": 4, "value": 4, "bound": 4.0, "status": "Optimal", "seconds": 0.4}
+{"sbox": "38EBD70CF156249A", "kind": "lin", "r": 5, "value": 5, "bound": 5.0, "status": "Optimal", "seconds": 0.5}
+{"sbox": "487BD6A0E31C25F9", "kind": "diff", "r": 1, "value": 1, "bound": 1.0, "status": "Optimal", "seconds": 0.2}
+{"sbox": "487BD6A0E31C25F9", "kind": "diff", "r": 2, "value": 2, "bound": 2.0, "status": "Optimal", "seconds": 0.2}
+{"sbox": "487BD6A0E31C25F9", "kind": "diff", "r": 3, "value": 4, "bound": 4.0, "status": "Optimal", "seconds": 2.3}
+{"sbox": "487BD6A0E31C25F9", "kind": "diff", "r": 4, "value": 6, "bound": 6.0, "status": "Optimal", "seconds": 8.3}
+{"sbox": "487BD6A0E31C25F9", "kind": "diff", "r": 5, "value": 10, "bound": 10.0, "status": "Optimal", "seconds": 187.7}
+x": "487BD6A0E31C25F9", "kind": "lin", "r": 2, "value": 2, "bound": 2.0, "status": "Optimal", "seconds": 0.2}
+{"sbox": "487BD6A0E31C25F9", "kind": "lin", "r": 3, "value": 3, "bound": 3.0, "status": "Optimal", "seconds": 0.3}
+{"sbox": "487BD6A0E31C25F9", "kind": "lin", "r": 4, "value": 4, "bound": 4.0, "status": "Optimal", "seconds": 0.4}
+{"sbox": "487BD6A0E31C25F9", "kind": "lin", "r": 5, "value": 5, "bound": 5.0, "status": "Optimal", "seconds": 0.5}
